@@ -1,0 +1,54 @@
+*,
+::before,
+::after {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: Roboto, Helvetica, sans-serif;
+  background: linear-gradient(to right, #283048, #859398);
+  color: #f1f1f1;
+  padding: clamp(20px, 5vw, 50px) 10px 10px;
+  text-align: center;
+}
+
+h1 {
+  span {
+    font-weight: 100;
+  }
+  margin-block-end: 32px;
+}
+
+.board {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  max-width: 512px;
+  margin: auto;
+
+  margin-block-end: 80px;
+}
+
+.square {
+  font-family: Playfair Display, sans-serif;
+  aspect-ratio: 1/1;
+  box-shadow: 0 0 0 1px rgba(0, 0, 0, 0.5);
+  border: 1px solid rgba(0, 0, 0, 0.75);
+  cursor: pointer;
+  align-content: center;
+  text-align: center;
+  font-size: 3rem;
+}
+
+.game_status {
+  font-size: 2rem;
+}
+
+button {
+  border: none;
+  padding: 4px 16px;
+  margin-block-start: 24px;
+  border-radius: 8px;
+  cursor: pointer;
+}
